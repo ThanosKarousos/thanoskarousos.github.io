@@ -1,6 +1,6 @@
-# Thanos Karousos CV
+# Thanos Karousos — CV Website
 
-A responsive, print-friendly personal CV and portfolio website.
+An online portfolio for me. Some notes about local development are below. Enjoy!
 
 ## Preview locally
 
@@ -14,9 +14,11 @@ Then visit `http://localhost:8000`.
 
 ## Customize
 
-Replace the placeholder profile, experience, project, skill, email, and social
-link content in `index.html`. Design tokens and responsive styles are in
-`styles.css`.
+Update content in `index.html`. Design tokens and responsive styles are in
+`styles.css`; color-theme and print behavior are in `script.js`.
+
+The public version intentionally excludes the CV's phone number and birth year.
+Add those only if you want them publicly visible.
 
 ## Publish with GitHub Pages
 
